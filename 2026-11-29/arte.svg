@@ -1,0 +1,101 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+    <marker id="arrowhead3" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#FF7A1A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- INSTITUCIONAL tag -->
+  <rect x="60" y="168" width="300" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="210" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" fill="#0A2540" text-anchor="middle">INSTITUCIONAL</text>
+
+  <!-- Illustration: blueprint (PROJETO) -> arrow with ART badge -> panels (INSTALACAO) -->
+  <g transform="translate(60,250)">
+    <!-- ground line -->
+    <line x1="0" y1="340" x2="940" y2="340" stroke="#3E6890" stroke-width="3"/>
+
+    <!-- LEFT: blueprint / project -->
+    <g transform="translate(10,140)">
+      <rect x="0" y="0" width="220" height="170" rx="6" fill="#123A5E" stroke="#3E6890" stroke-width="2"/>
+      <!-- document lines -->
+      <line x1="25" y1="30" x2="195" y2="30" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="25" y1="55" x2="160" y2="55" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="25" y1="80" x2="195" y2="80" stroke="#5A7591" stroke-width="3"/>
+      <!-- small dimension/ruler marks -->
+      <line x1="25" y1="105" x2="25" y2="130" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="60" y1="105" x2="60" y2="130" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="25" y1="117" x2="60" y2="117" stroke="#FF7A1A" stroke-width="3"/>
+      <!-- pencil -->
+      <path d="M 150 140 L 175 115 L 190 130 L 165 155 Z" fill="#FF7A1A"/>
+      <path d="M 175 115 L 183 107 L 198 122 L 190 130 Z" fill="#C9D6E3"/>
+      <text x="110" y="-15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#C9D6E3">PROJETO</text>
+    </g>
+
+    <!-- CENTER: ART badge connecting both -->
+    <g transform="translate(450,195)">
+      <circle cx="0" cy="0" r="46" fill="#0A2540" stroke="#FF7A1A" stroke-width="4"/>
+      <text x="0" y="8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="24" fill="#FF7A1A">ART</text>
+    </g>
+    <path d="M 240 275 L 395 230" stroke="#FF7A1A" stroke-width="4" fill="none" marker-end="url(#arrowhead3)"/>
+    <path d="M 505 230 L 650 275" stroke="#FF7A1A" stroke-width="4" fill="none" marker-end="url(#arrowhead3)"/>
+
+    <!-- RIGHT: solar panels / installation -->
+    <g transform="translate(650,140)">
+      <rect x="0" y="100" width="290" height="40" rx="3" fill="#123A5E" stroke="#3E6890" stroke-width="2"/>
+      <g transform="translate(5,30)">
+        <path d="M 0 90 L 40 55 L 130 55 L 130 95 L 0 100 Z" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+        <g transform="translate(12,62)">
+          <rect x="0" y="0" width="105" height="30" rx="2" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+          <line x1="26" y1="0" x2="26" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+          <line x1="52" y1="0" x2="52" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+          <line x1="78" y1="0" x2="78" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+        </g>
+      </g>
+      <g transform="translate(150,30)">
+        <path d="M 0 90 L 40 55 L 130 55 L 130 95 L 0 100 Z" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+        <g transform="translate(12,62)">
+          <rect x="0" y="0" width="105" height="30" rx="2" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+          <line x1="26" y1="0" x2="26" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+          <line x1="52" y1="0" x2="52" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+          <line x1="78" y1="0" x2="78" y2="30" stroke="#5A7591" stroke-width="1.5"/>
+        </g>
+      </g>
+      <!-- worker figure -->
+      <circle cx="245" cy="35" r="14" fill="#C9D6E3"/>
+      <rect x="233" y="48" width="24" height="34" rx="6" fill="#FF7A1A"/>
+      <text x="145" y="175" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#C9D6E3">INSTALAÇÃO</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="705" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">MESMA EQUIPE,</text>
+  <text x="60" y="753" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">DO PROJETO</text>
+  <text x="60" y="830" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66" fill="#FF7A1A">À INSTALAÇÃO</text>
+
+  <line x1="60" y1="868" x2="1020" y2="868" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="918" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Quem assina o seu projeto solar é</text>
+  <text x="60" y="953" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">quem sobe no telhado pra instalar?</text>
+  <text x="60" y="988" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Na Amper, sim — mesmo engenheiro</text>
+  <text x="60" y="1023" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">responsável, do início ao fim.</text>
+
+  <text x="60" y="1073" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="22" fill="#C9D6E3">*Pergunte isso antes de assinar</text>
+  <text x="60" y="1104" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="22" fill="#C9D6E3">qualquer proposta de FV, BESS ou EVSE.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1265" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="40" fill="#0A2540">SALVA ESSE POST 💾</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>

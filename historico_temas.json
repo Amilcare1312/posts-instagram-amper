@@ -1295,6 +1295,14 @@
       "dados_usados": [
         "um hectare plano bem aproveitado pode abrigar entre 0,5 e 1 MW de potência solar instalada, variando com a tecnologia e o equipamento (estimativa ilustrativa)"
       ]
+    },
+    {
+      "data": "2026-11-29",
+      "dia_semana": "domingo",
+      "pilar": "Institucional / CTA comercial",
+      "tema": "Equipe de instalação própria da Amper Energia, treinada e vinculada ao mesmo processo de engenharia que projetou o sistema, sob o mesmo responsável técnico (ART), do diagnóstico ao comissionamento",
+      "angulo": "Diferente dos institucionais de 12/07 (engenharia vs. \"vendedor de paineis\"), 19/07 (exclusividade Grupo A/CELESC-D), 26/07 (uma unica equipe FV+BESS+EVSE), 02/08 (ART como garantia formal), 09/08 (especializacao regional em SC), 16/08 (o que entra no diagnostico tecnico gratuito), 23/08 (acompanhamento pos-instalacao/monitoramento), 30/08 (equipamentos Tier 1), 06/09 (atendimento chave-na-mao ponta a ponta), 13/09 (postura consultiva \"ainda nao e a hora\"), 20/09 (capacidade limitada de diagnosticos/semana), 27/09 (memorial tecnico completo vs. proposta resumida), 11/10 (revisao tecnica cruzada por segundo engenheiro senior), 18/10 (diversidade de segmentos atendidos), 25/10 (segunda opiniao tecnica sobre projetos de terceiros), 01/11 (processo de garantia/RMA conduzido pela engenharia), 08/11 (revisao de geracao real x projetada), 15/11 (EVSE dimensionado no estudo de carga) e 22/11 (dossie tecnico para financiamento), hoje o foco e a execucao em campo: contraste entre empresas que terceirizam a instalacao para equipes sem relacao com o memorial tecnico do projeto e a Amper, onde quem instala passa pelo mesmo processo de engenharia e responde ao mesmo engenheiro responsavel (ART) que projetou o sistema, reduzindo erros de execucao que o papel nao mostra (fixacao fora do calculo estrutural, string fora da orientacao prevista, aterramento sem conferencia final). CTA de salvar, retomando o ciclo de rotacao de CTAs do pilar (diagnostico em 01/11, site em 08/11, whatsapp em 15/11, comentar em 22/11).",
+      "dados_usados": []
     }
   ]
 }
