@@ -1,0 +1,11 @@
+Carregador de carro elétrico na empresa é só ligar numa tomada mais forte? 🔌
+
+Esse é um mito que vira conta cara rápido. Um ponto de recarga EVSE corporativo — principalmente pensando em frota — pode puxar dezenas de kW simultâneos, e essa potência soma direto na demanda contratada da empresa.
+
+Sem projeto elétrico e estudo de carga, o resultado típico é estourar a demanda do Grupo A e pagar multa de ultrapassagem pra CELESC-D todo mês, ou sobrecarregar o padrão de entrada já existente.
+
+O carregador precisa entrar no mesmo estudo de carga do restante da instalação, com dimensionamento de proteção e, quando faz sentido, gestão de horário de recarga pra não competir com o pico de produção. ⚡
+
+Sua empresa está planejando pontos de recarga pra frota? Visita nosso site e entende como funciona o diagnóstico técnico da Amper. ✅
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #mitoouverdade #evse #carregadorveicular #mobilidadeeletrica #demandacontratada #grupoa #celescd #engenhariaeletrica
