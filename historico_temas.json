@@ -1311,6 +1311,16 @@
       "tema": "Mito de que instalar um carregador de carro eletrico (EVSE) na empresa e so \"ligar numa tomada mais forte\", sem projeto eletrico ou avaliacao de demanda contratada",
       "angulo": "Diferente dos mitos anteriores do pilar (tarifa binomia, tamanho do sistema vs. curva de carga, clima nublado, fatura zerada, tempo real vs. rede, dimensionamento definitivo, venda de excedente, blecaute, perda de eficiencia, instala e esquece, fator de potencia, risco de incendio, telhado inadequado, parada de obra, homologacao CELESC-D lenta, BESS obrigatorio, blecaute de novo, esperar regulacao estabilizar, risco de raio), hoje o foco sai do FV puro e entra na linha EVSE: desmistifica a ideia de que um carregador veicular corporativo e so uma tomada mais potente, mostrando que a potencia de recarga soma a demanda contratada do Grupo A e exige estudo de carga e projeto eletrico, sob risco de multa de ultrapassagem na CELESC-D ou sobrecarga do padrao de entrada. CTA de site, seguindo o ciclo de rotacao de CTAs do pilar (diagnostico em 23/11, site em 30/11).",
       "dados_usados": []
+    },
+    {
+      "data": "2026-12-01",
+      "dia_semana": "terca",
+      "pilar": "Dado/número de impacto — economia, geração distribuída, tarifa CELESC-D",
+      "tema": "Impacto da escolha de modalidade tarifária (Verde x Azul) na fatura do Grupo A/CELESC-D, além do tamanho do sistema solar",
+      "angulo": "Diferente dos ângulos recentes do pilar (multa por ultrapassagem de demanda + BESS em 24/11, validade dos créditos de 60 meses em 17/11, tributos/ICMS na fatura em 10/11, irradiação SC vs. Nordeste em 03/11), hoje o foco é mostrar que a escolha entre modalidade tarifária Verde (demanda única) e Azul (demanda diferenciada ponta/fora de ponta) pesa na fatura do Grupo A/CELESC-D independente do tamanho do sistema solar instalado, e que um projeto de GD bem feito revisa a modalidade tarifária junto com o dimensionamento, não só o telhado disponível. CTA de salvar o post, retomando o ciclo de rotação de CTAs do pilar (diagnóstico em 13/10, whatsapp em 20/10, salvar em 27/10, site em 03/11, comentar em 10/11, diagnóstico em 17/11, whatsapp em 24/11).",
+      "dados_usados": [
+        "ajustar uma modalidade tarifária mal encaixada pode representar de 5% a 15% de economia adicional na fatura, somada ao que a geração solar já reduz (estimativa ilustrativa)"
+      ]
     }
   ]
 }

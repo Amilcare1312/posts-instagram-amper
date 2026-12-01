@@ -1,0 +1,98 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- DADO DO DIA tag -->
+  <rect x="60" y="168" width="230" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="175" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#0A2540" text-anchor="middle">DADO DO DIA</text>
+
+  <!-- Illustration: contrato (Verde x Azul) -> ajuste -> economia extra somada ao FV -->
+  <g transform="translate(70,245)">
+    <rect x="0" y="0" width="940" height="330" rx="8" fill="#FFFFFF"/>
+
+    <!-- Contract card with Verde/Azul toggle -->
+    <g transform="translate(70,55)">
+      <rect x="0" y="0" width="210" height="220" rx="10" fill="#0A2540"/>
+      <rect x="20" y="22" width="170" height="10" rx="4" fill="#C9D6E3"/>
+      <rect x="20" y="44" width="120" height="10" rx="4" fill="#C9D6E3"/>
+
+      <!-- Verde option -->
+      <circle cx="40" cy="110" r="16" fill="#C9D6E3"/>
+      <text x="40" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" fill="#0A2540">V</text>
+      <text x="70" y="115" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFFFFF">VERDE</text>
+
+      <!-- Azul option (selected) -->
+      <circle cx="40" cy="155" r="16" fill="#FF7A1A"/>
+      <text x="40" y="161" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13" fill="#0A2540">A</text>
+      <text x="70" y="160" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#FF7A1A">AZUL</text>
+      <path d="M 120 155 L 135 168 L 165 130" fill="none" stroke="#FF7A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="105" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="14" fill="#C9D6E3">MODALIDADE</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <line x1="300" y1="165" x2="375" y2="165" stroke="#C9D6E3" stroke-width="5"/>
+    <polygon points="375,152 400,165 375,178" fill="#C9D6E3"/>
+
+    <!-- Coin stack: economia extra -->
+    <g transform="translate(455,55)">
+      <ellipse cx="60" cy="195" rx="60" ry="16" fill="#0A2540"/>
+      <ellipse cx="60" cy="170" rx="60" ry="16" fill="#0A2540"/>
+      <ellipse cx="60" cy="145" rx="60" ry="16" fill="#0A2540"/>
+      <ellipse cx="60" cy="120" rx="60" ry="16" fill="#FF7A1A"/>
+      <text x="60" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" fill="#0A2540">$</text>
+      <text x="60" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#0A2540">ECONOMIA EXTRA</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <line x1="630" y1="165" x2="705" y2="165" stroke="#C9D6E3" stroke-width="5"/>
+    <polygon points="705,152 730,165 705,178" fill="#C9D6E3"/>
+
+    <!-- Sun / solar icon -->
+    <g transform="translate(790,80)">
+      <circle cx="60" cy="60" r="42" fill="#FF7A1A"/>
+      <g stroke="#FF7A1A" stroke-width="7" stroke-linecap="round">
+        <line x1="60" y1="-5" x2="60" y2="12"/>
+        <line x1="60" y1="108" x2="60" y2="125"/>
+        <line x1="-5" y1="60" x2="12" y2="60"/>
+        <line x1="108" y1="60" x2="125" y2="60"/>
+        <line x1="12" y1="12" x2="24" y2="24"/>
+        <line x1="96" y1="96" x2="108" y2="108"/>
+        <line x1="12" y1="108" x2="24" y2="96"/>
+        <line x1="96" y1="24" x2="108" y2="12"/>
+      </g>
+      <text x="60" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#0A2540">+ GERAÇÃO FV</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="690" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" fill="#FFFFFF">MODALIDADE TARIFÁRIA</text>
+  <text x="60" y="738" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" fill="#FFFFFF">ERRADA PODE CUSTAR</text>
+  <text x="60" y="825" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="68" fill="#FF7A1A">5 A 15%*</text>
+
+  <line x1="60" y1="865" x2="1020" y2="865" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="915" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Verde ou Azul: a modalidade</text>
+  <text x="60" y="950" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">pesa na fatura além do tamanho</text>
+  <text x="60" y="985" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">do sistema solar instalado.</text>
+
+  <text x="60" y="1070" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">*Estimativa ilustrativa de economia adicional ao</text>
+  <text x="60" y="1101" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">ajustar a modalidade. Não é dado oficial certificado.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1265" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">SALVA ESSE POST 📌</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>
