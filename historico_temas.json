@@ -1321,6 +1321,17 @@
       "dados_usados": [
         "ajustar uma modalidade tarifária mal encaixada pode representar de 5% a 15% de economia adicional na fatura, somada ao que a geração solar já reduz (estimativa ilustrativa)"
       ]
+    },
+    {
+      "data": "2026-12-02",
+      "dia_semana": "quarta",
+      "pilar": "Caso de sucesso / prova social",
+      "tema": "Indústria de papel e celulose genérica no Vale do Itajaí/SC onde o diagnóstico técnico identificou fator de potência baixo (puxado por motores e máquinas de grande porte), gerando multa de ultrapassagem de reativos na fatura independente do consumo; a solução combinou banco de capacitores para correção com o sistema FV dimensionado já considerando essa compensação",
+      "angulo": "Ângulo de fator de potência baixo / correção com banco de capacitores (penalidade por reativos na fatura, não relacionada a volume de consumo) inédito nos últimos 30 dias do pilar, que trouxeram coordenação de proteção FV x UPS em componentes eletrônicos (04/11), FV+EVSE em recarga de empilhadeiras em beneficiamento de arroz (11/11), laudo estrutural de telhado em serraria (18/11) e BESS para qualidade de energia em indústria têxtil (25/11); novo setor genérico (papel e celulose) ainda não usado nos exemplos anteriores do pilar. CTA de diagnóstico, retomando o ciclo de rotação de CTAs do pilar (whatsapp em 04/11, salvar em 11/11, comentar em 18/11, site em 25/11).",
+      "dados_numericos": {
+        "reducao_fatura_por_correcao_fp_percentual": "3-8 (estimativa ilustrativa, penalidade por ultrapassagem de reativos evitada ao corrigir o fator de potência)",
+        "payback_fv_bess_autoconsumo_mt_grupoA_anos": "4-7 (estimativa ilustrativa, faixa típica para autoconsumo em média tensão Grupo A/CELESC-D)"
+      }
     }
   ]
 }
