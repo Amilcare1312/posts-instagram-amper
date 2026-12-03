@@ -1,0 +1,100 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- DICA PRATICA tag -->
+  <rect x="60" y="168" width="260" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="190" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#0A2540" text-anchor="middle">DICA PRÁTICA</text>
+
+  <!-- Illustration: string box with CC breaker, Isc callout -->
+  <g transform="translate(60,235)">
+    <rect x="0" y="0" width="960" height="340" rx="18" fill="#12395F" stroke="#3E6890" stroke-width="3"/>
+
+    <!-- sun -->
+    <circle cx="880" cy="50" r="22" fill="#FF7A1A"/>
+
+    <!-- panel strings feeding into combiner box -->
+    <g transform="translate(60,40)">
+      <rect x="0" y="0" width="130" height="60" fill="#0A2540" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="20" y1="0" x2="20" y2="60" stroke="#3E6890" stroke-width="2"/>
+      <line x1="45" y1="0" x2="45" y2="60" stroke="#3E6890" stroke-width="2"/>
+      <line x1="70" y1="0" x2="70" y2="60" stroke="#3E6890" stroke-width="2"/>
+      <line x1="95" y1="0" x2="95" y2="60" stroke="#3E6890" stroke-width="2"/>
+      <line x1="110" y1="0" x2="110" y2="60" stroke="#3E6890" stroke-width="2"/>
+
+      <rect x="0" y="90" width="130" height="60" fill="#0A2540" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="20" y1="90" x2="20" y2="150" stroke="#3E6890" stroke-width="2"/>
+      <line x1="45" y1="90" x2="45" y2="150" stroke="#3E6890" stroke-width="2"/>
+      <line x1="70" y1="90" x2="70" y2="150" stroke="#3E6890" stroke-width="2"/>
+      <line x1="95" y1="90" x2="95" y2="150" stroke="#3E6890" stroke-width="2"/>
+      <line x1="110" y1="90" x2="110" y2="150" stroke="#3E6890" stroke-width="2"/>
+
+      <rect x="0" y="180" width="130" height="60" fill="#0A2540" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="20" y1="180" x2="20" y2="240" stroke="#3E6890" stroke-width="2"/>
+      <line x1="45" y1="180" x2="45" y2="240" stroke="#3E6890" stroke-width="2"/>
+      <line x1="70" y1="180" x2="70" y2="240" stroke="#3E6890" stroke-width="2"/>
+      <line x1="95" y1="180" x2="95" y2="240" stroke="#3E6890" stroke-width="2"/>
+      <line x1="110" y1="180" x2="110" y2="240" stroke="#3E6890" stroke-width="2"/>
+    </g>
+
+    <!-- cables from strings to string box -->
+    <path d="M 190 70 L 330 150" stroke="#C9D6E3" stroke-width="3" fill="none"/>
+    <path d="M 190 160 L 330 165" stroke="#C9D6E3" stroke-width="3" fill="none"/>
+    <path d="M 190 250 L 330 180" stroke="#C9D6E3" stroke-width="3" fill="none"/>
+
+    <!-- string box -->
+    <rect x="330" y="100" width="170" height="150" rx="10" fill="#0A2540" stroke="#FF7A1A" stroke-width="4"/>
+    <text x="415" y="90" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C9D6E3" text-anchor="middle">STRING BOX</text>
+
+    <!-- breaker symbol inside box -->
+    <line x1="415" y1="135" x2="415" y2="155" stroke="#FF7A1A" stroke-width="5"/>
+    <line x1="415" y1="155" x2="440" y2="185" stroke="#FF7A1A" stroke-width="5"/>
+    <line x1="415" y1="185" x2="415" y2="215" stroke="#FF7A1A" stroke-width="5"/>
+    <circle cx="415" cy="135" r="6" fill="#FF7A1A"/>
+    <circle cx="415" cy="215" r="6" fill="#FF7A1A"/>
+
+    <!-- output cable to inverter -->
+    <path d="M 500 175 L 620 175" stroke="#C9D6E3" stroke-width="3" fill="none"/>
+    <rect x="620" y="130" width="110" height="90" rx="8" fill="#12395F" stroke="#C9D6E3" stroke-width="3"/>
+    <text x="675" y="180" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C9D6E3" text-anchor="middle">INVERSOR</text>
+
+    <!-- Isc callout -->
+    <rect x="540" y="40" width="180" height="56" rx="8" fill="#FF7A1A"/>
+    <text x="630" y="65" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="18" fill="#0A2540" text-anchor="middle">Isc ≠ corrente</text>
+    <text x="630" y="87" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="18" fill="#0A2540" text-anchor="middle">nominal</text>
+
+    <!-- label -->
+    <text x="0" y="300" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C9D6E3">proteção CC calculada pela corrente de curto-circuito, não só pela nominal</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">SEU DISJUNTOR CC FOI</text>
+  <text x="60" y="738" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="54" fill="#FF7A1A">DIMENSIONADO</text>
+  <text x="60" y="800" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="54" fill="#FF7A1A">PRA QUÊ, EXATAMENTE?</text>
+
+  <line x1="60" y1="838" x2="1020" y2="838" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="888" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Proteção do string box pela</text>
+  <text x="60" y="925" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">corrente de curto-circuito (Isc),</text>
+  <text x="60" y="962" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">não só pela corrente nominal.</text>
+
+  <text x="60" y="1015" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">Margem mínima de referência: 1,25x o Isc</text>
+  <text x="60" y="1047" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">(referência técnica, não substitui o cálculo do projeto)</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1255" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="30" fill="#0A2540">CHAMA A AMPER NO WHATSAPP</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>

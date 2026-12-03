@@ -1,0 +1,13 @@
+O disjuntor do string box do seu sistema solar foi dimensionado pra quê, exatamente? ⚡
+
+Em muitos projetos, a proteção CC do string box é escolhida só pela corrente nominal dos módulos — o número "bonito" da ficha técnica. Só que, numa falha real (curto entre strings, por exemplo), o que importa é a corrente de curto-circuito (Isc), que é maior que a nominal.
+
+Se o disjuntor ou fusível CC for subdimensionado para esse cenário, ele pode não atuar como deveria na hora da falta — e um problema pontual vira risco de dano maior no equipamento ou até início de um ponto de aquecimento na própria caixa de combinação.
+
+A prática correta: dimensionar a proteção CC com margem sobre o Isc de cada módulo/string, não só sobre a corrente nominal — a própria norma de instalações FV recomenda um fator de segurança mínimo (geralmente a partir de 1,25x o Isc, referência técnica, não substitui o cálculo específico do projeto).
+
+Isso é cálculo de projeto, não catálogo de peça — e é esse tipo de detalhe que separa um string box "genérico" de um dimensionado para o seu sistema.
+
+Já perguntou pro seu fornecedor como a proteção CC do seu sistema foi calculada? Chama a Amper no WhatsApp e a gente te explica 📲
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #engenhariaeletrica #protecaoeletrica #stringbox #energiasolarsc #usinasolar #grupoa #celescd #dicasolar
