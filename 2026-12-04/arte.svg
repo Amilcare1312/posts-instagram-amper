@@ -1,0 +1,95 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- Illustration: reuniao de pre-obra (kickoff tecnico) -->
+  <g transform="translate(60,185)">
+    <rect x="0" y="0" width="960" height="330" rx="18" fill="#12395F" stroke="#3E6890" stroke-width="3"/>
+
+    <text x="40" y="45" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#C9D6E3">REUNIÃO DE PRÉ-OBRA (KICKOFF)</text>
+
+    <!-- dividers -->
+    <line x1="340" y1="65" x2="340" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+    <line x1="660" y1="65" x2="660" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+
+    <!-- ITEM 1: CRONOGRAMA (calendario) -->
+    <g transform="translate(55,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <!-- calendario -->
+      <rect x="28" y="16" width="64" height="58" rx="6" fill="none" stroke="#FF7A1A" stroke-width="5"/>
+      <line x1="28" y1="34" x2="92" y2="34" stroke="#FF7A1A" stroke-width="4"/>
+      <line x1="42" y1="8" x2="42" y2="22" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round"/>
+      <line x1="78" y1="8" x2="78" y2="22" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="45" cy="50" r="5" fill="#8FA7C2"/>
+      <circle cx="60" cy="50" r="5" fill="#8FA7C2"/>
+      <circle cx="75" cy="50" r="5" fill="#FF7A1A"/>
+      <circle cx="45" cy="64" r="5" fill="#8FA7C2"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">CRONOGRAMA</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">datas e janelas definidas</text>
+    </g>
+
+    <!-- ITEM 2: ACESSOS (chave/portao) -->
+    <g transform="translate(375,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <!-- chave -->
+      <circle cx="42" cy="38" r="16" fill="none" stroke="#FF7A1A" stroke-width="5"/>
+      <circle cx="42" cy="38" r="5" fill="none" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="56" y1="50" x2="92" y2="86" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round"/>
+      <line x1="78" y1="72" x2="88" y2="62" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round"/>
+      <line x1="86" y1="80" x2="96" y2="70" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">ACESSOS</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">áreas e horários combinados</text>
+    </g>
+
+    <!-- ITEM 3: RESPONSAVEIS (aperto de mao) -->
+    <g transform="translate(695,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <!-- duas pessoas simplificadas apertando a mao -->
+      <circle cx="35" cy="24" r="12" fill="none" stroke="#8FA7C2" stroke-width="4"/>
+      <path d="M 18 70 C 18 48 52 48 52 70" fill="none" stroke="#8FA7C2" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="90" cy="24" r="12" fill="none" stroke="#FF7A1A" stroke-width="4"/>
+      <path d="M 73 70 C 73 48 107 48 107 70" fill="none" stroke="#FF7A1A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 45 62 L 65 62 L 80 54 L 86 60 L 68 70 L 45 70 Z" fill="#FF7A1A"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">RESPONSÁVEIS</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">quem faz o quê, dos 2 lados</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="610" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">ANTES DO PRIMEIRO</text>
+  <text x="60" y="672" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FF7A1A">PARAFUSO,</text>
+  <text x="60" y="734" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">TEM REUNIÃO</text>
+
+  <line x1="60" y1="772" x2="1020" y2="772" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="835" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">Reunião de pré-obra entre</text>
+  <text x="60" y="872" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">engenharia Amper e cliente,</text>
+  <text x="60" y="909" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">antes da equipe de campo</text>
+  <text x="60" y="946" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">ser mobilizada.</text>
+
+  <text x="60" y="1005" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">Imprevisto não previsto é o</text>
+  <text x="60" y="1040" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">que mais atrasa uma obra.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1258" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">CHAMA A AMPER NO WHATSAPP</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>

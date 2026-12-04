@@ -1342,6 +1342,14 @@
       "dados_numericos": {
         "fator_seguranca_min_isc_referencia": "1,25x o Isc do módulo/string (referência técnica usual de dimensionamento de proteção CC, não substitui o cálculo específico do projeto)"
       }
+    },
+    {
+      "data": "2026-12-04",
+      "dia_semana": "sexta",
+      "pilar": "Bastidores / equipe / processo de engenharia",
+      "tema": "Reunião de pré-obra (kickoff técnico) entre engenharia Amper e cliente antes da mobilização da equipe de instalação em campo",
+      "angulo": "Mostrar o alinhamento prévio de cronograma, acessos/áreas, horários e responsabilidades de cada lado como etapa de engenharia que evita atrasos e imprevistos na obra, reforçando que instalação não começa sem esse planejamento",
+      "dados_usados": []
     }
   ]
 }
