@@ -1350,6 +1350,17 @@
       "tema": "Reunião de pré-obra (kickoff técnico) entre engenharia Amper e cliente antes da mobilização da equipe de instalação em campo",
       "angulo": "Mostrar o alinhamento prévio de cronograma, acessos/áreas, horários e responsabilidades de cada lado como etapa de engenharia que evita atrasos e imprevistos na obra, reforçando que instalação não começa sem esse planejamento",
       "dados_usados": []
+    },
+    {
+      "data": "2026-12-05",
+      "dia_semana": "sabado",
+      "pilar": "Sustentabilidade / propósito",
+      "tema": "Economia gerada pela energia solar liberando orçamento de instituições sem fins lucrativos (asilos, escolas filantrópicas, hospitais comunitários) em SC para a missão social",
+      "angulo": "Reposicionar sustentabilidade além do meio ambiente, ligando-a ao propósito social: instituições filantrópicas também pagam tarifa alta de energia (muitas em Grupo A/CELESC-D), e a economia gerada pela geração solar própria pode ser redirecionada do custo fixo de energia para o cuidado direto com pessoas. Ângulo inédito frente ao histórico do pilar (efeito sobre despacho termelétrico em 03/10, diesel de contingência em 17/10, carbon payback em 24/10, agrovoltaica em 31/10, sombreamento térmico em 07/11, floating PV em 14/11, certificação I-REC em 21/11, brownfield solar em 28/11). CTA de salvar, continuando o ciclo de rotação do pilar (site em 21/11, comentar em 28/11).",
+      "dados_usados": [
+        "Economia estimada de 30% a 50% na fatura de energia com geração solar própria (ilustrativa, não certificada)",
+        "Payback estimado de 4 a 7 anos para autoconsumo em média tensão, Grupo A/CELESC-D"
+      ]
     }
   ]
 }
