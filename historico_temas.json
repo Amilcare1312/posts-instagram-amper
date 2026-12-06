@@ -1361,6 +1361,17 @@
         "Economia estimada de 30% a 50% na fatura de energia com geração solar própria (ilustrativa, não certificada)",
         "Payback estimado de 4 a 7 anos para autoconsumo em média tensão, Grupo A/CELESC-D"
       ]
+    },
+    {
+      "data": "2026-12-06",
+      "dia_semana": "domingo",
+      "pilar": "Institucional / CTA comercial",
+      "tema": "Autoconsumo (usina própria, reduz a fatura) vs. investimento via modelo PPA (usina que gera renda vendendo energia a outro consumidor Grupo A/CELESC-D) como dois projetos de engenharia distintos",
+      "angulo": "Diferente dos institucionais anteriores (engenharia vs. vendedor de paineis, exclusividade Grupo A/CELESC-D, equipe unica FV+BESS+EVSE, ART, especializacao regional, diagnostico gratuito, acompanhamento pos-instalacao, equipamentos Tier 1, atendimento chave-na-mao, postura consultiva, capacidade limitada de diagnosticos, transparencia documental, revisao cruzada, diversidade de segmentos, segunda opiniao tecnica, RMA, revisao de performance, EVSE no estudo de carga, dossie para credito, equipe de instalacao propria), hoje o foco e mostrar que o diagnostico tecnico da Amper primeiro identifica o objetivo financeiro do cliente (reduzir a propria fatura vs. investir e receber como um PPA) antes de dimensionar qualquer sistema, ja que sao projetos com dimensionamento, contrato e prazo de retorno diferentes; CTA de agendar diagnostico gratuito, reiniciando o ciclo de rotacao do pilar (diagnostico em 01/11, site em 08/11, whatsapp em 15/11, comentar em 22/11, salvar em 29/11)",
+      "dados_usados": [
+        "payback estimado de 4 a 7 anos para autoconsumo em média tensão Grupo A/CELESC-D (estimativa ilustrativa)",
+        "payback estimado de 3 a 5 anos para investidores em usinas solares de investimento no modelo PPA (estimativa ilustrativa)"
+      ]
     }
   ]
 }

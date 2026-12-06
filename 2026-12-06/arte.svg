@@ -1,0 +1,109 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+    <marker id="arrowhead3" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#FF7A1A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- INSTITUCIONAL tag -->
+  <rect x="60" y="168" width="300" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="210" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" fill="#0A2540" text-anchor="middle">INSTITUCIONAL</text>
+
+  <!-- Illustration: AUTOCONSUMO (house+panel -> fatura menor) <- DIAGNOSTICO -> INVESTIMENTO PPA (usina -> R$) -->
+  <g transform="translate(60,250)">
+    <!-- ground line -->
+    <line x1="0" y1="340" x2="940" y2="340" stroke="#3E6890" stroke-width="3"/>
+
+    <!-- LEFT: autoconsumo (building + panel + reduced bill) -->
+    <g transform="translate(10,120)">
+      <text x="110" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#C9D6E3">AUTOCONSUMO</text>
+      <!-- roof panel -->
+      <path d="M 25 65 L 65 32 L 175 32 L 175 68 L 25 68 Z" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+      <g transform="translate(37,38)">
+        <rect x="0" y="0" width="118" height="26" rx="2" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+        <line x1="30" y1="0" x2="30" y2="26" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="59" y1="0" x2="59" y2="26" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="88" y1="0" x2="88" y2="26" stroke="#5A7591" stroke-width="1.5"/>
+      </g>
+      <!-- building body -->
+      <rect x="25" y="68" width="150" height="85" fill="#123A5E" stroke="#3E6890" stroke-width="2"/>
+      <rect x="55" y="100" width="30" height="53" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+      <rect x="115" y="90" width="26" height="26" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+      <!-- arrow down to fatura -->
+      <line x1="100" y1="160" x2="100" y2="205" stroke="#FF7A1A" stroke-width="4" marker-end="url(#arrowhead3)"/>
+      <!-- fatura card, shrinking bar -->
+      <rect x="35" y="215" width="130" height="60" rx="6" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+      <line x1="50" y1="233" x2="120" y2="233" stroke="#C9D6E3" stroke-width="3"/>
+      <line x1="50" y1="250" x2="95" y2="250" stroke="#5A7591" stroke-width="3"/>
+      <text x="100" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#FF7A1A">SUA FATURA ↓</text>
+    </g>
+
+    <!-- CENTER: DIAGNOSTICO badge -->
+    <g transform="translate(470,210)">
+      <circle cx="0" cy="0" r="52" fill="#0A2540" stroke="#FF7A1A" stroke-width="4"/>
+      <text x="0" y="-4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#FF7A1A">DIAGNÓS-</text>
+      <text x="0" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#FF7A1A">TICO</text>
+    </g>
+    <path d="M 230 195 L 410 210" stroke="#FF7A1A" stroke-width="4" fill="none" marker-end="url(#arrowhead3)"/>
+    <path d="M 530 210 L 710 195" stroke="#FF7A1A" stroke-width="4" fill="none" marker-end="url(#arrowhead3)"/>
+
+    <!-- RIGHT: investimento PPA (usina solar de terceiro -> R$) -->
+    <g transform="translate(650,120)">
+      <text x="120" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#C9D6E3">INVESTIMENTO</text>
+      <!-- ground-mount usina rack -->
+      <rect x="0" y="130" width="280" height="10" fill="#3E6890"/>
+      <path d="M 10 130 L 50 85 L 130 85 L 130 133 L 10 133 Z" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+      <g transform="translate(20,92)">
+        <rect x="0" y="0" width="95" height="28" rx="2" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+        <line x1="24" y1="0" x2="24" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="48" y1="0" x2="48" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="72" y1="0" x2="72" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+      </g>
+      <path d="M 150 130 L 190 85 L 270 85 L 270 133 L 150 133 Z" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+      <g transform="translate(160,92)">
+        <rect x="0" y="0" width="95" height="28" rx="2" fill="#123A5E" stroke="#FF7A1A" stroke-width="2"/>
+        <line x1="24" y1="0" x2="24" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="48" y1="0" x2="48" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+        <line x1="72" y1="0" x2="72" y2="28" stroke="#5A7591" stroke-width="1.5"/>
+      </g>
+      <!-- arrow to coin -->
+      <line x1="140" y1="160" x2="140" y2="205" stroke="#FF7A1A" stroke-width="4" marker-end="url(#arrowhead3)"/>
+      <!-- coin / renda -->
+      <circle cx="140" cy="245" r="38" fill="#123A5E" stroke="#FF7A1A" stroke-width="3"/>
+      <text x="140" y="256" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="26" fill="#FF7A1A">R$</text>
+      <text x="140" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#FF7A1A">RENDA PPA ↑</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="705" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">AUTOCONSUMO</text>
+  <text x="60" y="753" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">OU INVESTIMENTO?</text>
+  <text x="60" y="830" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FF7A1A">A ENGENHARIA DEFINE</text>
+
+  <line x1="60" y1="868" x2="1020" y2="868" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="918" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Reduzir sua própria fatura ou</text>
+  <text x="60" y="953" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">investir numa usina para terceiros?</text>
+  <text x="60" y="988" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Projeto, contrato e retorno são</text>
+  <text x="60" y="1023" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">diferentes para cada objetivo.</text>
+
+  <text x="60" y="1073" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="22" fill="#C9D6E3">*Pergunte isso antes de aceitar</text>
+  <text x="60" y="1104" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="22" fill="#C9D6E3">qualquer proposta de solar FV.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1265" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" fill="#0A2540">AGENDE O DIAGNÓSTICO 🔎</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>
