@@ -1372,6 +1372,16 @@
         "payback estimado de 4 a 7 anos para autoconsumo em média tensão Grupo A/CELESC-D (estimativa ilustrativa)",
         "payback estimado de 3 a 5 anos para investidores em usinas solares de investimento no modelo PPA (estimativa ilustrativa)"
       ]
+    },
+    {
+      "data": "2026-12-07",
+      "dia_semana": "segunda",
+      "pilar": "Educativo",
+      "tema": "Mito de que manutencao de sistema fotovoltaico e so limpar os paineis de tempos em tempos",
+      "angulo": "Sujeira reduz geracao, mas em sistemas de Grupo A/CELESC-D a maior causa real de perda de geracao e de risco de incendio costuma ser falha eletrica silenciosa (conexao solta, string degradada, protecao descalibrada), nao sujeira visivel; reforca a necessidade de inspecao termografica periodica das conexoes/strings, aperto de torque e checagem do inversor e protecao, aproveitando para destacar o servico de inspecao termografica da Amper. CTA de comentar, seguindo o ciclo de rotacao de CTAs do pilar (diagnostico em 23/11, site em 30/11, comentar em 07/12).",
+      "dados_usados": [
+        "queda de geracao estimada entre 5% e 15% ao longo do tempo por falhas eletricas nao detectadas (faixa ilustrativa, varia por instalacao)"
+      ]
     }
   ]
 }
