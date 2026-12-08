@@ -1382,6 +1382,16 @@
       "dados_usados": [
         "queda de geracao estimada entre 5% e 15% ao longo do tempo por falhas eletricas nao detectadas (faixa ilustrativa, varia por instalacao)"
       ]
+    },
+    {
+      "data": "2026-12-08",
+      "dia_semana": "terca",
+      "pilar": "Dado/número de impacto — economia, geração distribuída, tarifa CELESC-D",
+      "tema": "Diferença entre a tarifa de energia no horário de ponta e fora de ponta na modalidade Azul do Grupo A/CELESC-D, e como o BESS permite deslocar o consumo para aproveitar essa diferença (peak shaving/arbitragem horária)",
+      "angulo": "Diferente dos ângulos recentes do pilar (modalidade tarifária Verde x Azul em 01/12, multa por ultrapassagem de demanda + BESS em 24/11, validade dos créditos de 60 meses em 17/11, tributos/ICMS na fatura em 10/11), hoje o foco é mostrar que a tarifa de energia (R$/kWh) em si muda bastante entre ponta e fora de ponta na modalidade Azul, e que o BESS resolve isso deslocando no tempo quando a energia é consumida/armazenada, não só reduzindo demanda contratada ou evitando multa. CTA de visitar o site, seguindo o ciclo de rotação de CTAs do pilar (diagnóstico em 13/10, whatsapp em 20/10, salvar em 27/10, site em 03/11, comentar em 10/11, diagnóstico em 17/11, whatsapp em 24/11, salvar em 01/12).",
+      "dados_usados": [
+        "diferença de tarifa de energia entre horário de ponta e fora de ponta de 2 a 5 vezes na modalidade Azul do Grupo A/CELESC-D (estimativa ilustrativa, varia por subgrupo e modalidade)"
+      ]
     }
   ]
 }
