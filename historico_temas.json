@@ -1392,6 +1392,17 @@
       "dados_usados": [
         "diferença de tarifa de energia entre horário de ponta e fora de ponta de 2 a 5 vezes na modalidade Azul do Grupo A/CELESC-D (estimativa ilustrativa, varia por subgrupo e modalidade)"
       ]
+    },
+    {
+      "data": "2026-12-09",
+      "dia_semana": "quarta",
+      "pilar": "Caso de sucesso / prova social",
+      "tema": "Rede de supermercados genérica na Grande Florianópolis/SC, onde o diagnóstico técnico identificou que a carga de refrigeração contínua (câmaras frias e freezers) cria um perfil de consumo quase constante ao longo do dia, simplificando o dimensionamento do FV por autoconsumo direto, enquanto o BESS foi avaliado não pela economia, mas pelo risco de perda de produtos perecíveis em caso de queda de energia da CELESC-D",
+      "angulo": "Ângulo de perfil de carga quase constante (refrigeração contínua) e BESS como mitigação de risco de perecíveis, não como ganho de economia, inédito nos últimos 30 dias do pilar, que trouxeram fator de potência baixo em papel e celulose (02/12), BESS para qualidade de energia em têxtil (25/11), laudo estrutural de telhado em serraria (18/11) e FV+EVSE com empilhadeiras em beneficiamento de arroz (11/11); novo setor genérico (varejo/supermercado) ainda não usado nos exemplos anteriores do pilar. CTA de chamar no WhatsApp, retomando o ciclo de rotação de CTAs do pilar (salvar em 11/11, comentar em 18/11, site em 25/11, diagnóstico em 02/12).",
+      "dados_numericos": {
+        "reducao_fatura_autoconsumo_refrigeracao_percentual": "20-30 (estimativa ilustrativa, cobertura do consumo diurno constante da refrigeração)",
+        "payback_autoconsumo_mt_grupoA_anos": "4-7 (estimativa ilustrativa, faixa típica para autoconsumo em média tensão Grupo A/CELESC-D)"
+      }
     }
   ]
 }

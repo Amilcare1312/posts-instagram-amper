@@ -1,0 +1,13 @@
+Tem comércio em que a conta de luz quase não varia de hora em hora — e isso muda completamente o projeto solar. 🧊
+
+Numa rede de supermercados genérica na Grande Florianópolis/SC, o diagnóstico técnico encontrou um perfil pouco comum: câmaras frias e freezers rodando o dia inteiro, quase sem pico e sem vale. Diferente de uma fábrica com turnos e máquinas ligando e desligando, aqui o consumo é praticamente uma linha reta.
+
+Isso simplificou o dimensionamento do FV, focado em cobrir boa parte desse consumo constante durante o dia. Já o BESS entrou na conversa por outro motivo: não para economizar mais, mas para avaliar o risco de perder produtos perecíveis numa queda de energia da CELESC-D.
+
+Numa faixa ilustrativa, a geração solar reduziu entre 20% e 30% da fatura*, com payback estimado em 4 a 7 anos para autoconsumo em média tensão, Grupo A/CELESC-D*.
+
+Sua operação tem câmara fria ou estoque refrigerado? Chama a gente no WhatsApp e vamos olhar o seu caso 📲
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #grupoa #celescd #bess #cadeiafria #varejo #engenhariaeletrica #eficienciaenergetica
+
+*Estimativas ilustrativas, variam conforme perfil de carga e estudo de viabilidade de cada instalação. Não são dados oficiais certificados.
