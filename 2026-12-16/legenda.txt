@@ -1,0 +1,13 @@
+Uma indústria de laticínios achou que seu consumo de energia era "sempre igual". O diagnóstico mostrou outra história. 🥛⚡
+
+No Oeste catarinense, fomos chamados por uma indústria de laticínios genérica para dimensionar um sistema FV. O processo de pasteurização funciona por batelada: bombas, trocadores de calor e resfriadores ligam concentrados em poucas horas do dia, não o dia inteiro.
+
+Pela média diária de consumo, o sistema pareceria pequeno. Mas no horário da batelada, a demanda instantânea pode chegar a ser 2 a 3 vezes maior que essa média — estimativa ilustrativa, cada planta tem sua curva real.
+
+Por isso o dimensionamento usou a curva de carga por horário de batelada, e não a média do dia, pra o FV realmente cobrir o pico de consumo — não só "parecer" suficiente no papel.
+
+Isso evita dois erros opostos: sistema subdimensionado (que não ajuda no pico que mais pesa na conta) e sistema sobredimensionado (que custa mais do que a operação precisa).
+
+Salva esse post se você avalia o tamanho de um sistema solar só pelo "quanto a empresa consome por mês" — sem olhar a curva de carga real. 📊
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #energiafotovoltaica #industria #laticinios #curvadecarga #engenhariaeletrica #grupoa #celescd #dimensionamentofv
