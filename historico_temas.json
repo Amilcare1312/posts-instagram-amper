@@ -1419,6 +1419,16 @@
       "tema": "Indústria de laticínios genérica no Oeste catarinense, cujo processo de pasteurização por batelada gera um perfil de consumo com pico concentrado em poucas horas do dia, bem acima da média diária",
       "angulo": "Ângulo de consumo por batelada (pico concentrado) vs. consumo constante inédito nos últimos 30 dias do pilar, que trouxeram refrigeração contínua em supermercados (09/12), fator de potência em papel e celulose (02/12), micro-quedas de tensão em têxtil (25/11) e laudo estrutural em serraria (18/11); novo setor genérico (laticínios/agroindústria) ainda não usado nos exemplos anteriores do pilar. Mostra que o dimensionamento FV correto usa a curva de carga real por horário de batelada, não a média mensal de consumo, evitando tanto sistema subdimensionado quanto sobredimensionado. CTA de salvar o post, retomando o ciclo de rotação de CTAs do pilar (site em 25/11, diagnóstico em 02/12, whatsapp em 09/12).",
       "dados_numericos": "Pico de demanda da batelada estimado em 2 a 3x a média diária de consumo (estimativa ilustrativa, não dado oficial, varia por planta)"
+    },
+    {
+      "data": "2026-12-17",
+      "dia_semana": "quinta",
+      "pilar": "Dica prática — economia, dimensionamento, cuidados com o sistema",
+      "tema": "Dimensionamento elétrico correto do circuito dedicado ao carregador veicular (EVSE) corporativo: proteção DR Tipo B e diversidade de carga com múltiplos pontos de recarga",
+      "angulo": "Mostrar que ligar o EVSE no quadro existente sem recalcular nada pula dois cuidados de engenharia: proteção DR Tipo B contra corrente de falha em CC (que o DR comum Tipo A/AC não detecta) e a diversidade de carga de múltiplos pontos de recarga, que precisa entrar no mesmo estudo de carga do FV/BESS para não estourar a demanda contratada do Grupo A/CELESC-D. CTA de visitar o site, retomando o ciclo de rotação de CTAs do pilar (salvar em 19/11, diagnóstico em 26/11, whatsapp em 03/12, comentar em 10/12).",
+      "dados_usados": [
+        "carregador EV corporativo adicionando cerca de 7 a 22 kW de demanda por ponto de recarga (estimativa ilustrativa, varia por modelo de carregador)"
+      ]
     }
   ]
 }

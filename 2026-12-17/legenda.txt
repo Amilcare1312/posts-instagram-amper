@@ -1,0 +1,13 @@
+O carregador do carro elétrico da empresa foi instalado como uma tomada mais forte — ou como um projeto elétrico de verdade? 🔌
+
+Cada vez mais empresas em SC eletrificam parte da frota e simplesmente ligam o carregador (EVSE) no quadro que já existe, sem recalcular nada.
+
+Dois cuidados que a engenharia não pode pular:
+
+→ Proteção DR Tipo B: carregadores EV podem gerar corrente de falha em corrente contínua, que o DR comum (Tipo A/AC) não detecta — sem o Tipo B, a proteção existe só no papel.
+
+→ Diversidade de carga: cada ponto de recarga corporativo costuma adicionar algo como 7 a 22 kW à demanda (faixa ilustrativa, varia por carregador) — com vários pontos juntos, isso estoura rápido a demanda contratada se EVSE, FV e BESS não entrarem no mesmo estudo de carga.
+
+Quer saber se a infraestrutura elétrica da sua empresa está pronta para EVSE sem sustos na fatura? 🌐 Visite nosso site e fale com a engenharia.
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #EVSE #mobilidadeeletrica #carregadorveicular #engenhariaeletrica #grupoa #celescd #BESS #energiaeletrica
