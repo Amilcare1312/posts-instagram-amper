@@ -1429,6 +1429,14 @@
       "dados_usados": [
         "carregador EV corporativo adicionando cerca de 7 a 22 kW de demanda por ponto de recarga (estimativa ilustrativa, varia por modelo de carregador)"
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "dia_semana": "sexta",
+      "pilar": "Bastidores / equipe / processo de engenharia",
+      "tema": "Protocolo de obra da engenharia Amper para condições climáticas adversas (vento forte, risco de descarga atmosférica) durante instalação de sistemas FV/BESS/EVSE",
+      "angulo": "Diferente dos bastidores de 17/07 (etapas gerais do processo), 24/07 (perfis técnicos do time), 31/07 (testes de comissionamento), 07/08 (visita técnica de campo), 14/08 (estudo de proteção/relé ANSI), 21/08 (homologação pós-comissionamento CELESC-D), 28/08 (cálculo estrutural NBR 6123), 04/09 (segurança do trabalho NR-35/10), 11/09 (comissionamento elétrico pré-energização), 18/09 (simulação computacional de geração), 25/09 (dossiê técnico final), 02/10 (inspeção de recebimento de materiais), 16/10 (compatibilização de projeto em campo), 23/10 (monitoramento regulatório contínuo), 30/10 (relatório periódico de progresso de obra), 06/11 (revisão técnica cruzada), 13/11 (curadoria técnica de fornecedores), 20/11 (treinamento de handover), 27/11 (logística/transporte de equipamentos) e 04/12 (reunião de pré-obra/kickoff), aqui o foco é o protocolo de segurança e engenharia para condições climáticas adversas durante a execução da obra — limites definidos para suspender trabalho em altura (vento, risco de raio) e proteção de equipamentos sensíveis antes da chuva —, reforçando que a parada por clima é decisão documentada, não improviso, e que o atraso entra no cronograma formal. CTA de salvar, retomando a rotação de CTAs do pilar (site em 20/11, comentar em 27/11, whatsapp em 04/12).",
+      "dados_numericos": "Faixa ilustrativa de vento para suspensão de trabalho em altura: ~40-50 km/h (estimativa, varia por tipo de estrutura e norma de segurança aplicável). Não citado como dado oficial certificado."
     }
   ]
 }
