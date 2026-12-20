@@ -1,0 +1,84 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- Illustration: cenario otimista vs conservador -->
+  <g transform="translate(60,185)">
+    <rect x="0" y="0" width="960" height="330" rx="18" fill="#12395F" stroke="#3E6890" stroke-width="3"/>
+
+    <text x="40" y="45" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#C9D6E3">PROJEÇÃO FINANCEIRA SEM MAQUIAGEM</text>
+
+    <!-- dividers -->
+    <line x1="340" y1="65" x2="340" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+    <line x1="660" y1="65" x2="660" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+
+    <!-- ITEM 1: CENARIO OTIMISTA (descartado) -->
+    <g transform="translate(55,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <polyline points="18,70 45,55 70,58 100,25" fill="none" stroke="#8FA7C2" stroke-width="4" stroke-dasharray="7,6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="122" cy="8" r="22" fill="#8FA7C2"/>
+      <path d="M 113 -1 L 131 17 M 131 -1 L 113 17" stroke="#0A2540" stroke-width="5" stroke-linecap="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">CENÁRIO OTIMISTA</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">não é o que a Amper usa</text>
+    </g>
+
+    <!-- ITEM 2: DEGRADACAO REAL DOS MODULOS -->
+    <g transform="translate(375,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <rect x="22" y="22" width="86" height="50" rx="5" fill="none" stroke="#FF7A1A" stroke-width="4"/>
+      <line x1="22" y1="37" x2="108" y2="37" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="22" y1="57" x2="108" y2="57" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="51" y1="22" x2="51" y2="72" stroke="#FF7A1A" stroke-width="3"/>
+      <line x1="80" y1="22" x2="80" y2="72" stroke="#FF7A1A" stroke-width="3"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <text x="122" y="15" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" fill="#0A2540" text-anchor="middle">%</text>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">DEGRADAÇÃO REAL</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">dos módulos no cálculo</text>
+    </g>
+
+    <!-- ITEM 3: PAYBACK CONFIAVEL (documento + check) -->
+    <g transform="translate(695,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <rect x="28" y="15" width="60" height="75" rx="4" fill="none" stroke="#8FA7C2" stroke-width="4"/>
+      <line x1="38" y1="32" x2="78" y2="32" stroke="#8FA7C2" stroke-width="3"/>
+      <line x1="38" y1="46" x2="78" y2="46" stroke="#8FA7C2" stroke-width="3"/>
+      <line x1="38" y1="60" x2="62" y2="60" stroke="#8FA7C2" stroke-width="3"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">PAYBACK CONFIÁVEL</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">o número do diagnóstico</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="610" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">PAYBACK SEM</text>
+  <text x="60" y="672" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FF7A1A">PREMISSA</text>
+  <text x="60" y="734" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">OTIMISTA</text>
+
+  <line x1="60" y1="772" x2="1020" y2="772" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="835" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">O número fica menos</text>
+  <text x="60" y="872" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">bonito na venda — e é o</text>
+  <text x="60" y="909" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">número em que dá pra</text>
+  <text x="60" y="946" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">confiar depois.</text>
+
+  <text x="60" y="1005" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">Payback estimado: 3-5 anos (investidor) e</text>
+  <text x="60" y="1040" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">4-7 anos (autoconsumo MT), faixa ilustrativa.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1258" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">ACESSE O SITE</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>

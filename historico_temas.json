@@ -1448,6 +1448,17 @@
         "bateria de veículo elétrico costuma ser substituída ao atingir ~70-80% da capacidade original (estimativa ilustrativa)",
         "remanufatura para uso estacionário pode estender a vida útil total da bateria em 5 a 10 anos adicionais antes do descarte final (estimativa ilustrativa, varia por tecnologia e uso)"
       ]
+    },
+    {
+      "data": "2026-12-20",
+      "dia_semana": "domingo",
+      "pilar": "Institucional / CTA comercial",
+      "tema": "Projeção de retorno financeiro (payback) da Amper sempre com premissas conservadoras (degradação real dos módulos, sem reajuste tarifário otimista), não o cenário mais otimista possível",
+      "angulo": "Diferente dos institucionais recentes (dossiê técnico como base de crédito em 22/11, equipe de instalação própria em 29/11, autoconsumo vs. investimento via PPA em 06/12), hoje o foco é mostrar que a simulação financeira do diagnóstico técnico da Amper usa premissas conservadoras (degradação real dos módulos, sem reajuste tarifário otimista, sem geração de dia perfeito o ano inteiro), resultando em um payback menos atraente na venda mas mais confiável depois. CTA de visitar o site, seguindo o ciclo de rotação de CTAs do pilar (diagnóstico em 01/11, site em 08/11, whatsapp em 15/11, comentar em 22/11, salvar em 29/11, diagnóstico em 06/12).",
+      "dados_numericos": {
+        "payback_investidor_anos": "3-5 (estimativa ilustrativa)",
+        "payback_autoconsumo_mt_anos": "4-7 (estimativa ilustrativa)"
+      }
     }
   ]
 }
