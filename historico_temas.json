@@ -1459,6 +1459,14 @@
         "payback_investidor_anos": "3-5 (estimativa ilustrativa)",
         "payback_autoconsumo_mt_anos": "4-7 (estimativa ilustrativa)"
       }
+    },
+    {
+      "data": "2026-12-21",
+      "dia_semana": "segunda",
+      "pilar": "Educativo",
+      "tema": "Mito de que um projeto fotovoltaico para indústria/comércio (Grupo A) é igual ao residencial, só em escala maior",
+      "angulo": "Diferente dos mitos anteriores do pilar (tarifa binômica, curva de carga, clima nublado, fatura zerada, tempo real vs. rede, dimensionamento definitivo, venda de excedente, blecaute, perda de eficiência, instala e esquece, fator de potência, risco de incêndio, telhado inadequado, parada de obra, homologação CELESC-D lenta, BESS obrigatório, blecaute de novo, esperar regulação estabilizar, risco de raio, EVSE tomada mais forte, manutenção = só limpeza), hoje o mito desfeito é a ideia de que projetar energia solar pra uma empresa do Grupo A é só 'escalar' o projeto residencial: em CELESC-D entram variáveis próprias de média tensão — estudo de demanda contratada, fator de potência mínimo, coordenação de proteção e seletividade e dimensionamento pela curva de carga —, reforçando o diferencial de projeto elétrico completo da Amper. CTA de salvar, retomando um CTA não usado desde 19/10 e variando do ciclo recente do pilar (diagnóstico em 23/11 → site em 30/11 → comentar em 07/12).",
+      "dados_numericos": []
     }
   ]
 }

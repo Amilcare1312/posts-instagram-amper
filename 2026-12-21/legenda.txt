@@ -1,0 +1,12 @@
+Projeto de energia solar pra empresa é só o residencial "só que maior"? Esse mito pode sair caro no seu Grupo A. 🤔
+
+Mito: projetar um sistema fotovoltaico pra indústria ou comércio segue a mesma lógica do residencial, só com mais painel.
+Verdade: em unidades de Grupo A/CELESC-D, o projeto entra em outro patamar técnico — estudo de demanda contratada, fator de potência mínimo, coordenação de proteção e seletividade, e dimensionamento a partir da curva de carga em média tensão.
+
+"Escalar" uma solução residencial sem esse estudo é caminho curto pra ultrapassagem de demanda, multa por fator de potência baixo ou proteção que desarma na hora errada.
+
+Projeto elétrico bem feito evita retrabalho e corte de geração lá na frente — resolver isso no papel sai bem mais barato do que depois de instalado.
+
+Salva esse post pra consultar antes de comparar propostas de projeto FV pra sua empresa. 📌
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #grupoa #celescd #projetoeletrico #energiasolarsc #mediatensao #demandacontratada #engenhariaeletrica
