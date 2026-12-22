@@ -1467,6 +1467,14 @@
       "tema": "Mito de que um projeto fotovoltaico para indústria/comércio (Grupo A) é igual ao residencial, só em escala maior",
       "angulo": "Diferente dos mitos anteriores do pilar (tarifa binômica, curva de carga, clima nublado, fatura zerada, tempo real vs. rede, dimensionamento definitivo, venda de excedente, blecaute, perda de eficiência, instala e esquece, fator de potência, risco de incêndio, telhado inadequado, parada de obra, homologação CELESC-D lenta, BESS obrigatório, blecaute de novo, esperar regulação estabilizar, risco de raio, EVSE tomada mais forte, manutenção = só limpeza), hoje o mito desfeito é a ideia de que projetar energia solar pra uma empresa do Grupo A é só 'escalar' o projeto residencial: em CELESC-D entram variáveis próprias de média tensão — estudo de demanda contratada, fator de potência mínimo, coordenação de proteção e seletividade e dimensionamento pela curva de carga —, reforçando o diferencial de projeto elétrico completo da Amper. CTA de salvar, retomando um CTA não usado desde 19/10 e variando do ciclo recente do pilar (diagnóstico em 23/11 → site em 30/11 → comentar em 07/12).",
       "dados_numericos": []
+    },
+    {
+      "data": "2026-12-22",
+      "dia_semana": "Terça-feira",
+      "pilar": "Dado/número de impacto — economia, geração distribuída, tarifa CELESC-D",
+      "tema": "Benefício tributário da depreciação acelerada do ativo FV/BESS para empresas no Lucro Real, antecipando a dedução de IRPJ/CSLL para os primeiros anos do investimento",
+      "angulo": "Diferente dos ângulos recentes do pilar (diferença de tarifa ponta x fora de ponta + BESS em 08/12, modalidade tarifária Verde x Azul em 01/12, multa por ultrapassagem de demanda + BESS em 24/11, validade dos créditos de 60 meses em 17/11, tributos/ICMS na fatura em 10/11), hoje o foco sai da fatura de energia e entra no lado tributário: mostrar que empresas no Lucro Real podem usar depreciação acelerada do ativo FV/BESS para antecipar a dedução de IRPJ/CSLL para os primeiros anos, aliviando o caixa justamente quando o investimento ainda pesa mais, antes mesmo do payback energético aparecer. CTA de comentar, retomando o ciclo de rotação de CTAs do pilar (diagnóstico em 17/11, whatsapp em 24/11, salvar em 01/12, site em 08/12).",
+      "dados_numericos": "Prazo padrão de depreciação linear de ativo imobilizado (~10 anos, taxa anual padrão de 10%) vs. depreciação acelerada concentrando a dedução fiscal em poucos anos — apresentado como estimativa ilustrativa, sem percentual oficial certificado, variando conforme enquadramento tributário (recomenda-se consulta a contador)."
     }
   ]
 }

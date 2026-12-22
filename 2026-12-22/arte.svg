@@ -1,0 +1,63 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- DADO DO DIA tag -->
+  <rect x="60" y="168" width="230" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="175" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#0A2540" text-anchor="middle">DADO DO DIA</text>
+
+  <!-- Illustration: linear depreciation vs accelerated depreciation chart -->
+  <g transform="translate(70,245)">
+    <rect x="0" y="0" width="940" height="330" rx="8" fill="#FFFFFF"/>
+
+    <!-- Axis -->
+    <line x1="60" y1="280" x2="880" y2="280" stroke="#0A2540" stroke-width="3"/>
+    <line x1="60" y1="40" x2="60" y2="280" stroke="#0A2540" stroke-width="3"/>
+
+    <!-- Linear depreciation line (slow, long) -->
+    <polyline points="60,60 230,110 400,160 570,210 740,240 860,260" fill="none" stroke="#3E6890" stroke-width="7" stroke-linecap="round"/>
+    <text x="700" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="18" fill="#3E6890">LINEAR (~10 ANOS)</text>
+
+    <!-- Accelerated depreciation line (steep, fast) -->
+    <polyline points="60,60 160,150 260,210 360,250 460,265 860,270" fill="none" stroke="#FF7A1A" stroke-width="9" stroke-linecap="round"/>
+    <text x="330" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="18" fill="#FF7A1A">ACELERADA (POUCOS ANOS)</text>
+
+    <!-- Highlight zone: first years -->
+    <rect x="60" y="40" width="200" height="240" fill="#FF7A1A" fill-opacity="0.08"/>
+    <text x="160" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#0A2540">1os ANOS</text>
+
+    <text x="30" y="30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#0A2540">R$</text>
+    <text x="840" y="300" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="#0A2540">TEMPO</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="690" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#FFFFFF">DEDUÇÃO DE IRPJ/CSLL</text>
+  <text x="60" y="736" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#FFFFFF">PODE SER ANTECIPADA</text>
+  <text x="60" y="823" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="60" fill="#FF7A1A">DEPRECIAÇÃO ACELERADA*</text>
+
+  <line x1="60" y1="860" x2="1020" y2="860" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="910" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#FFFFFF">Empresas no Lucro Real podem depreciar</text>
+  <text x="60" y="945" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#FFFFFF">o ativo FV/BESS mais rápido, aliviando</text>
+  <text x="60" y="980" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#FFFFFF">o caixa nos primeiros anos do projeto.</text>
+
+  <text x="60" y="1070" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">*Estimativa ilustrativa, varia por enquadramento</text>
+  <text x="60" y="1101" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">fiscal. Não é orientação tributária certificada.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1265" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">COMENTE AQUI 💬</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>
