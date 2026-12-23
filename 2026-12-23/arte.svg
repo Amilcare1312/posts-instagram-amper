@@ -1,0 +1,86 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- CASO DE SUCESSO tag -->
+  <rect x="60" y="168" width="300" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="210" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#0A2540" text-anchor="middle">CASO DE SUCESSO</text>
+
+  <!-- Illustration: monthly consumption bars, high in summer, low in winter -->
+  <g transform="translate(60,235)">
+    <rect x="0" y="0" width="960" height="380" rx="18" fill="#12395F" stroke="#3E6890" stroke-width="3"/>
+
+    <text x="30" y="40" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C9D6E3">Consumo mensal de energia ao longo do ano</text>
+
+    <!-- baseline -->
+    <line x1="50" y1="300" x2="910" y2="300" stroke="#3E6890" stroke-width="2"/>
+
+    <!-- average dashed line -->
+    <line x1="50" y1="220" x2="910" y2="220" stroke="#C9D6E3" stroke-width="3" stroke-dasharray="10,8"/>
+    <text x="910" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="end">média anual</text>
+
+    <!-- 12 month bars: Jan..Dez, high in verao (Jan-Mar, Dez), low in inverno (Jun-Ago) -->
+    <!-- heights (top y coords, baseline=300) -->
+    <g>
+      <rect x="55"  y="80"  width="52" height="220" fill="#FF7A1A"/>
+      <rect x="120" y="95"  width="52" height="205" fill="#FF7A1A"/>
+      <rect x="185" y="140" width="52" height="160" fill="#FF7A1A" opacity="0.85"/>
+      <rect x="250" y="190" width="52" height="110" fill="#5B86AC"/>
+      <rect x="315" y="230" width="52" height="70"  fill="#5B86AC"/>
+      <rect x="380" y="255" width="52" height="45"  fill="#3E6890"/>
+      <rect x="445" y="262" width="52" height="38"  fill="#3E6890"/>
+      <rect x="510" y="258" width="52" height="42"  fill="#3E6890"/>
+      <rect x="575" y="235" width="52" height="65"  fill="#5B86AC"/>
+      <rect x="640" y="200" width="52" height="100" fill="#5B86AC"/>
+      <rect x="705" y="150" width="52" height="150" fill="#FF7A1A" opacity="0.85"/>
+      <rect x="770" y="90"  width="52" height="210" fill="#FF7A1A"/>
+    </g>
+
+    <!-- high season callout -->
+    <rect x="655" y="35" width="250" height="38" rx="8" fill="#FF7A1A"/>
+    <text x="780" y="60" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#0A2540" text-anchor="middle">ALTA TEMPORADA</text>
+
+    <!-- low season callout -->
+    <rect x="375" y="320" width="230" height="38" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="2"/>
+    <text x="490" y="345" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="17" fill="#C9D6E3" text-anchor="middle">BAIXA TEMPORADA</text>
+
+    <!-- month labels -->
+    <text x="81"  y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#C9D6E3" text-anchor="middle">JAN</text>
+    <text x="406" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#C9D6E3" text-anchor="middle">JUL</text>
+    <text x="796" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#C9D6E3" text-anchor="middle">DEZ</text>
+
+    <text x="0" y="-8" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C9D6E3"> </text>
+  </g>
+
+  <text x="60" y="648" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#C9D6E3">hotel/pousada genérico · litoral de Santa Catarina</text>
+
+  <!-- Headline -->
+  <text x="60" y="705" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">DIMENSIONAR PELA</text>
+  <text x="60" y="758" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="38" fill="#FFFFFF">MÉDIA ANUAL É O</text>
+  <text x="60" y="830" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="56" fill="#FF7A1A">ERRO MAIS COMUM</text>
+
+  <line x1="60" y1="868" x2="1020" y2="868" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="918" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">Consumo 3-4x maior no verão* exige</text>
+  <text x="60" y="955" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#FFFFFF">curva mensal real, não média do ano.</text>
+
+  <text x="60" y="1008" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">*Estimativa ilustrativa, varia por operação</text>
+  <text x="60" y="1040" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="21" fill="#C9D6E3">e porte do hotel/pousada</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1265" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">COMENTE AQUI 💬</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>
