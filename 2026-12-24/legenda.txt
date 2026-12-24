@@ -1,0 +1,15 @@
+Sua bateria aguenta o pico — mas por quantos minutos? 🔋
+
+Muita empresa dimensiona o BESS (sistema de armazenamento) só pela potência, em kW: quanto ele consegue entregar num instante.
+
+Mas quem decide se o sistema cumpre a função é a capacidade, em kWh — quanta energia ele guarda para sustentar aquela carga pelo tempo necessário.
+
+→ BESS com potência alta e capacidade baixa: atende o pico, mas pode descarregar em minutos, antes da rede ou do gerador assumirem.
+
+→ BESS com capacidade alta e potência mal calculada: guarda energia de sobra, mas não entrega o pico quando a carga realmente exige — e custa mais do que precisaria.
+
+O dimensionamento correto cruza os dois: potência para o pico de demanda e capacidade (kWh) para a autonomia real que a operação exige, geralmente estimada em horas de backup das cargas críticas.
+
+Salve esse post para lembrar da diferença entre kW e kWh na próxima proposta de BESS que chegar na sua mesa. 💾
+
+#energiasolar #geracaodistribuida #fotovoltaica #santacatarina #BESS #armazenamentodeenergia #baterias #engenhariaeletrica #grupoa #celescd #eficienciaenergetica

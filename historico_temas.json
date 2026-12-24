@@ -1483,6 +1483,14 @@
       "tema": "Hotel/pousada genérico no litoral catarinense onde a sazonalidade turística (alta temporada no verão, baixa no inverno) gera consumo de energia muito variável ao longo do ano",
       "angulo": "Ângulo de sazonalidade de consumo (turismo/hotelaria no litoral de SC) inédito nos últimos 30 dias do pilar, que trouxeram consumo por batelada em laticínios (16/12), refrigeração contínua em supermercados (09/12), fator de potência em papel e celulose (02/12) e micro-quedas de tensão em têxtil (25/11); novo setor genérico (hotelaria/turismo) ainda não usado nos exemplos anteriores do pilar. Mostra que dimensionar o FV pela média anual de consumo é o erro mais comum nesses negócios, já que o sistema fica subaproveitado na baixa temporada (créditos acumulando e vencendo em até 60 meses na CELESC-D) ou insuficiente na alta temporada. CTA de comentar, seguindo o ciclo de rotação de CTAs do pilar (site em 25/11, diagnóstico em 02/12, whatsapp em 09/12, salvar em 16/12).",
       "dados_numericos": "Consumo estimado 3-4x maior na alta temporada (verão) do que na baixa temporada (inverno), apresentado como estimativa ilustrativa, variando por operação e porte do hotel/pousada; validade dos créditos de energia de até 60 meses na CELESC-D (referência regulatória, não estimativa)."
+    },
+    {
+      "data": "2026-12-24",
+      "dia_semana": "Quinta-feira",
+      "pilar": "Dica prática — economia, dimensionamento, cuidados com o sistema",
+      "tema": "Dimensionamento de BESS (sistema de armazenamento) diferenciando potência (kW) de capacidade/autonomia (kWh), evitando o erro de dimensionar só por um dos dois eixos",
+      "angulo": "Ângulo inédito no pilar nos últimos 30 dias (diferente de EVSE/DR Tipo B e diversidade de carga em 17/12, cabo solar certificado/UV em 10/12, proteção CC do string box por Isc em 03/12 e NR-35/acesso seguro em telhado em 26/11): hoje o foco é o próprio dimensionamento do armazenamento (BESS), ainda não abordado nas dicas técnicas anteriores do pilar, que tratavam majoritariamente de FV e EVSE. Explica que potência (kW) define o que o BESS entrega no pico, e capacidade (kWh) define por quanto tempo ele sustenta a carga — dimensionar por só um dos dois leva a sistema que descarrega rápido demais ou superdimensionado sem necessidade. CTA de salvar o post, retomando o ciclo de rotação de CTAs do pilar (diagnóstico em 26/11, whatsapp em 03/12, comentar em 10/12, site em 17/12).",
+      "dados_numericos": "Nenhum dado numérico oficial ou estimado citado; conteúdo conceitual sobre as duas grandezas (kW e kWh) do dimensionamento de BESS."
     }
   ]
 }
