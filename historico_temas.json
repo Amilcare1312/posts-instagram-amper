@@ -1491,6 +1491,14 @@
       "tema": "Dimensionamento de BESS (sistema de armazenamento) diferenciando potência (kW) de capacidade/autonomia (kWh), evitando o erro de dimensionar só por um dos dois eixos",
       "angulo": "Ângulo inédito no pilar nos últimos 30 dias (diferente de EVSE/DR Tipo B e diversidade de carga em 17/12, cabo solar certificado/UV em 10/12, proteção CC do string box por Isc em 03/12 e NR-35/acesso seguro em telhado em 26/11): hoje o foco é o próprio dimensionamento do armazenamento (BESS), ainda não abordado nas dicas técnicas anteriores do pilar, que tratavam majoritariamente de FV e EVSE. Explica que potência (kW) define o que o BESS entrega no pico, e capacidade (kWh) define por quanto tempo ele sustenta a carga — dimensionar por só um dos dois leva a sistema que descarrega rápido demais ou superdimensionado sem necessidade. CTA de salvar o post, retomando o ciclo de rotação de CTAs do pilar (diagnóstico em 26/11, whatsapp em 03/12, comentar em 10/12, site em 17/12).",
       "dados_numericos": "Nenhum dado numérico oficial ou estimado citado; conteúdo conceitual sobre as duas grandezas (kW e kWh) do dimensionamento de BESS."
+    },
+    {
+      "data": "2026-12-25",
+      "dia_semana": "sexta",
+      "pilar": "Bastidores / equipe / processo de engenharia",
+      "tema": "Vistoria de garantia / acompanhamento técnico meses após a energização do sistema",
+      "angulo": "Diferente dos bastidores de 13/11 (curadoria de fornecedores), 20/11 (handover de operação ao cliente), 27/11 (logística/transporte de equipamentos), 04/12 (reunião de kickoff pré-obra) e 18/12 (protocolo climático durante a obra), aqui o foco é a etapa pós-obra: a vistoria de garantia que a engenharia da Amper realiza meses depois da energização, comparando geração real registrada no inversor com a curva simulada em projeto e inspecionando conexões elétricas e, no caso de BESS, ciclos e alarmes do BMS, reforçando que o compromisso de engenharia continua após a entrega. CTA de agendar diagnóstico gratuito, retomando o início do ciclo de rotação de CTAs do pilar (diagnóstico em 13/11, site em 20/11, comentar em 27/11, whatsapp em 04/12, salvar em 18/12).",
+      "dados_usados": []
     }
   ]
 }

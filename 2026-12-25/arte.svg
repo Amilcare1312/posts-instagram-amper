@@ -1,0 +1,91 @@
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A2540"/>
+      <stop offset="100%" stop-color="#0D3054"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#bg)"/>
+
+  <!-- Top bar -->
+  <text x="60" y="80" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="44" fill="#FFFFFF">AMPER ENERGIA</text>
+  <text x="60" y="118" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" letter-spacing="1" fill="#C9D6E3">SOLAR FV · BESS · EVSE · SANTA CATARINA</text>
+  <rect x="60" y="135" width="90" height="5" fill="#FF7A1A"/>
+
+  <!-- BASTIDORES tag -->
+  <rect x="60" y="168" width="230" height="42" rx="6" fill="#FF7A1A"/>
+  <text x="175" y="196" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20" fill="#0A2540" text-anchor="middle">BASTIDORES</text>
+
+  <!-- Illustration: vistoria de garantia pos-obra -->
+  <g transform="translate(60,235)">
+    <rect x="0" y="0" width="960" height="330" rx="18" fill="#12395F" stroke="#3E6890" stroke-width="3"/>
+
+    <text x="40" y="45" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#C9D6E3">VISTORIA DE GARANTIA, MESES APÓS A OBRA</text>
+
+    <!-- dividers -->
+    <line x1="340" y1="65" x2="340" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+    <line x1="660" y1="65" x2="660" y2="300" stroke="#3E6890" stroke-width="2" stroke-dasharray="6,6"/>
+
+    <!-- ITEM 1: GERACAO (grafico real vs simulada) -->
+    <g transform="translate(55,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <line x1="15" y1="80" x2="15" y2="15" stroke="#8FA7C2" stroke-width="3" stroke-linecap="round"/>
+      <line x1="15" y1="80" x2="115" y2="80" stroke="#8FA7C2" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 25 65 L 50 45 L 75 55 L 100 25" fill="none" stroke="#C9D6E3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2,7"/>
+      <path d="M 25 70 L 50 50 L 75 60 L 100 35" fill="none" stroke="#FF7A1A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">GERAÇÃO</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">real x simulada</text>
+    </g>
+
+    <!-- ITEM 2: CONEXOES (lupa sobre terminal) -->
+    <g transform="translate(375,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <rect x="18" y="38" width="50" height="34" rx="4" fill="none" stroke="#8FA7C2" stroke-width="4"/>
+      <line x1="30" y1="38" x2="30" y2="20" stroke="#8FA7C2" stroke-width="4" stroke-linecap="round"/>
+      <line x1="56" y1="38" x2="56" y2="20" stroke="#8FA7C2" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="78" cy="58" r="22" fill="none" stroke="#FF7A1A" stroke-width="6"/>
+      <line x1="94" y1="74" x2="112" y2="92" stroke="#FF7A1A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="122" cy="8" r="22" fill="#FF7A1A"/>
+      <path d="M 111 8 L 119 17 L 134 -2" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">CONEXÕES</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">reaperto e inspeção</text>
+    </g>
+
+    <!-- ITEM 3: BESS (bateria com check de ciclos/alarmes) -->
+    <g transform="translate(695,95)">
+      <rect x="0" y="0" width="130" height="95" rx="8" fill="#0A2540" stroke="#3E6890" stroke-width="3"/>
+      <rect x="22" y="22" width="52" height="66" rx="6" fill="none" stroke="#8FA7C2" stroke-width="4"/>
+      <rect x="38" y="14" width="20" height="10" rx="3" fill="#8FA7C2"/>
+      <rect x="28" y="66" width="40" height="14" fill="#FF7A1A" opacity="0.85"/>
+      <rect x="28" y="48" width="40" height="14" fill="#FF7A1A" opacity="0.5"/>
+      <circle cx="98" cy="30" r="22" fill="#FF7A1A"/>
+      <path d="M 87 30 L 95 39 L 110 20" fill="none" stroke="#0A2540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="65" y="130" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#C9D6E3" text-anchor="middle">BESS</text>
+      <text x="65" y="155" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8FA7C2" text-anchor="middle">ciclos e alarmes</text>
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="60" y="610" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">A OBRA ACABOU.</text>
+  <text x="60" y="672" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FF7A1A">A VISTORIA,</text>
+  <text x="60" y="734" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="48" fill="#FFFFFF">NÃO.</text>
+
+  <line x1="60" y1="772" x2="1020" y2="772" stroke="#3E6890" stroke-width="2"/>
+
+  <!-- Body -->
+  <text x="60" y="835" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">Meses depois da energização,</text>
+  <text x="60" y="872" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">a engenharia volta ao local</text>
+  <text x="60" y="909" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">pra comparar a geração real</text>
+  <text x="60" y="946" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">com a curva simulada.</text>
+
+  <text x="60" y="1005" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">Desvio pequeno hoje é bem mais</text>
+  <text x="60" y="1040" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="24" fill="#C9D6E3">barato que corrigir depois.</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="0" y="1200" width="1080" height="150" fill="#FF7A1A"/>
+  <text x="60" y="1258" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="34" fill="#0A2540">AGENDE SEU DIAGNÓSTICO</text>
+  <text x="60" y="1315" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0A2540">@ampenergia</text>
+</svg>
