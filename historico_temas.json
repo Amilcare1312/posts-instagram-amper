@@ -1499,6 +1499,16 @@
       "tema": "Vistoria de garantia / acompanhamento técnico meses após a energização do sistema",
       "angulo": "Diferente dos bastidores de 13/11 (curadoria de fornecedores), 20/11 (handover de operação ao cliente), 27/11 (logística/transporte de equipamentos), 04/12 (reunião de kickoff pré-obra) e 18/12 (protocolo climático durante a obra), aqui o foco é a etapa pós-obra: a vistoria de garantia que a engenharia da Amper realiza meses depois da energização, comparando geração real registrada no inversor com a curva simulada em projeto e inspecionando conexões elétricas e, no caso de BESS, ciclos e alarmes do BMS, reforçando que o compromisso de engenharia continua após a entrega. CTA de agendar diagnóstico gratuito, retomando o início do ciclo de rotação de CTAs do pilar (diagnóstico em 13/11, site em 20/11, comentar em 27/11, whatsapp em 04/12, salvar em 18/12).",
       "dados_usados": []
+    },
+    {
+      "data": "2026-12-26",
+      "dia_semana": "sabado",
+      "pilar": "Sustentabilidade / propósito",
+      "tema": "Carports solares sobre estacionamentos corporativos em SC — geração de energia, sombra para veículos e infraestrutura pronta para pontos de recarga EVSE, sem disputar espaço com o telhado ou com área produtiva no solo",
+      "angulo": "Diferente do brownfield solar em áreas de mineração desativada (28/11), do impacto social em instituições filantrópicas (05/12) e da segunda vida de baterias de VE reaproveitadas em BESS (19/12), hoje o foco é um terceiro tipo de espaço subaproveitado — o estacionamento —, complementando o uso eficiente de telhados industriais (29/08) e de solo degradado (28/11), e amarrando com o portfólio EVSE da Amper ao mostrar que o carport já deixa a infraestrutura elétrica pronta para recarga de frota. CTA de WhatsApp, não usado no pilar desde 08/08, retomando o ciclo de rotação de CTAs (site em 21/11, comentar em 28/11, salvar em 05/12, comentar em 19/12).",
+      "dados_numericos": {
+        "potencia_carport_50_vagas_kwp": "60-120 (estimativa ilustrativa, varia com estrutura e espaçamento entre fileiras)"
+      }
     }
   ]
 }
